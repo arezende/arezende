@@ -1,64 +1,42 @@
-# 👋 Olá, eu sou o Anderson Rezende!
+# Anderson Rezende
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/anderson-soares-rezende" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:anderson.rezende@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+**Tech Lead | Arquiteto de Software | .NET | Inteligência Artificial Aplicada**
 
-Arquiteto de software e **líder técnico** com mais de 20 anos de experiência transformando desafios complexos em soluções que geram valor real para o negócio. Atuo na fronteira entre **engenharia backend robusta** e **IA aplicada** — de sistemas de missão crítica a soluções com LLMs e raciocínio neurossimbólico.
+Há mais de 20 anos desenvolvo sistemas corporativos, principalmente em C# e .NET. Na liderança técnica, concilio decisões de arquitetura e orientação de desenvolvedores com a implementação de funcionalidades.
 
-- 🏅 Liderei a frente técnica do sistema de credenciamento (**SABC**) dos **Jogos Olímpicos de Tóquio e Paris**, com mais de **50 mil credenciais** emitidas e **99,9% de disponibilidade** durante os Jogos.
-- 🚀 Como fundador da **Hiper Software**, desenvolvo ERPs sob medida em .NET com integrações a Amazon, Mercado Livre e Shopee, elevando a eficiência operacional dos clientes em até **25%**.
-- 🤖 Estruturei a **política de governança de uso de IA** do Comitê Olímpico do Brasil, alinhada à LGPD e a diretrizes internacionais.
+No Comitê Olímpico do Brasil, fui responsável pela especificação e pela liderança técnica do desenvolvimento do Sistema de Acesso a Benefícios e Credenciais (SABC) para os Jogos Olímpicos de Tóquio e Paris. O sistema já emitiu aproximadamente 5 mil credenciais desde sua implantação.
 
----
+Em 2005, fundei a Hiper Software, onde desenvolvo sistemas de gestão empresarial e de armazenagem para editoras e distribuidoras. Trabalhei em integrações com Amazon, Mercado Livre, Magalu e WooCommerce. A integração com a Shopee é feita por meio do ANYMARKET.
 
-### 🌱 Atualmente...
+## Projetos em destaque
 
-- 🎓 **Mestrando em Engenharia de Sistemas e Computação** (Eng. de Dados e Conhecimento) na **COPPE/UFRJ**.
-- 🔬 Pesquisando **IA neurossimbólica**: combinação de LLMs com **lógica de primeira ordem (FOL)** para validação automática de contratos.
-- 📚 **MBA em Gestão de Projetos** concluído na **FGV**.
+- [HiperNFe](https://github.com/arezende/hipernfe) — Biblioteca em C# para emissão e gestão de notas fiscais eletrônicas (NF-e).
+- [ContractFOL](https://github.com/arezende/contract-validate) — Pipeline neurossimbólico para detecção de inconsistências em contratos comerciais.
 
----
+## Formação e pesquisa
 
-### 💻 Tecnologias e Metodologias
+Sou bacharel em Ciência da Computação pela UFF, com MBA em Gestão de Projetos pela FGV e mestrando em Engenharia de Sistemas e Computação na COPPE/UFRJ, na área de Engenharia de Dados e Conhecimento.
 
-**Backend & Arquitetura**
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
-  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API"/>
-</p>
+Na dissertação, investigo como combinar modelos de linguagem e lógica de primeira ordem para detectar inconsistências em contratos. Desenvolvo em Python um pipeline que representa cláusulas contratuais como fórmulas lógicas e utiliza o Z3 para verificar se elas podem ser satisfeitas simultaneamente.
 
-**IA & Dados**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs"/>
-  <img src="https://img.shields.io/badge/RAG%20%26%20Agentes-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="RAG e Agentes"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</p>
+## Publicações científicas
 
-**Frontend**
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-</p>
+**[AI-Augmented Weak Signal Detection for Emerging Technologies](https://doi.org/10.5220/0015429100004985)**  
+Rezende, A. et al. KDIR 2026, Angers, França. SciTePress, 2026, p. 419–426.  
+DOI [10.5220/0015429100004985](https://doi.org/10.5220/0015429100004985)
 
-**DevOps & Metodologias Ágeis**
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
-  <img src="https://img.shields.io/badge/Scrum-0073B1?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum"/>
-</p>
+Nesse trabalho, investigamos como identificar e priorizar sinais fracos de tecnologias emergentes em documentos de transporte, saúde, educação e finanças. Combinamos agentes de software, modelos de linguagem e avaliação multicritério pelo método PINC.
 
----
+## Tecnologias
 
-### 📊 Minhas Estatísticas no GitHub
+| Área | Tecnologias |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core, Entity Framework Core |
+| Frontend | Angular, JavaScript, React |
+| Dados | SQL Server, PostgreSQL, MySQL |
+| Integração | APIs REST, SOAP, Webhooks, WCF |
+| Infraestrutura e controle de versão | Docker, Linux, IIS, Git |
+| Testes | xUnit |
+| Pesquisa | Python, LLMs, embeddings, Z3 |
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=arezende&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arezende&layout=compact&langs_count=7&theme=dracula"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/anderson-soares-rezende/)
